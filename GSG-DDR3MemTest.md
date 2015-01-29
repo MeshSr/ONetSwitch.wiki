@@ -1,7 +1,7 @@
 ###Intro  
 This project set is for ONetSwitch30 DDR3 on Zynq PL side only, implementing an example design to show the write/read process.
 
-_Demo runs in **u-boot**._  
+_Demo runs at **u-boot** level._  
 
 ###Project List  
 | Board | Project |
@@ -11,7 +11,6 @@ _Demo runs in **u-boot**._
 |ONetSwitch45|`N/A`|
 
 ###Pre-Built Images  
-Notice that images for GSG projects are using FAT boot ONLY.  
 * For quick start demo.  
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |

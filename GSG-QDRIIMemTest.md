@@ -1,7 +1,7 @@
 ###Intro  
 This project set is for ONetSwitch45 QDRII+ only, implementing a migrated QDRII+ example design from Kintex-7 MIG2.0.
 
-_Demo runs in **u-boot**._  
+_Demo runs at **u-boot** level._  
 
 ###Project List  
 | Board | Project |
@@ -11,7 +11,6 @@ _Demo runs in **u-boot**._
 |ONetSwitch45|[ons45-gsg-5-mqdr_test](https://github.com/MeshSr/onetswitch45/tree/master/ons45-gsg-5-mqdr_test)|
 
 ###Pre-Built Images  
-Notice that images for GSG projects are using FAT boot ONLY.  
 * For quick start demo.  
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |

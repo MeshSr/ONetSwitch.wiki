@@ -1,7 +1,7 @@
 ###Intro  
 This project set shows the basic interconnection among the PHYs and the MACs, verifies the Zynq PL Ethernet ports as a most important feature on an ONetSwitch.
 
-_Demo runs in **u-boot**._  
+_Demo runs at **u-boot** level._  
 
 ###Project List  
 | Board | Project |
@@ -11,7 +11,6 @@ _Demo runs in **u-boot**._
 |ONetSwitch45|[ons45-gsg-3-4x_loopmac](https://github.com/MeshSr/onetswitch45/tree/master/ons45-gsg-3-4x_loopmac)|
 
 ###Pre-Built Images  
-Notice that images for GSG projects are using FAT boot ONLY.  
 * For quick start demo.  
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |

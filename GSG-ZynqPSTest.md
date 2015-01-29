@@ -1,7 +1,7 @@
 ###Intro  
 This project set implements a minimum Zynq PS block with basic board settings, using templates provided by the SDK to test all peripherals and the DDR3 memory on the CPU side.  
 
-_Demo runs in **Linux** or **SDK GDB**._  
+_Demo runs at **Linux** level, and **Xilinx SDK GDB** is used._  
 
 ###Project List  
 | Board | Project |
@@ -11,7 +11,6 @@ _Demo runs in **Linux** or **SDK GDB**._
 |ONetSwitch45|[ons45-gsg-1-procsys](https://github.com/MeshSr/onetswitch45/tree/master/ons45-gsg-1-procsys)|
 
 ###Pre-Built Images  
-Notice that images for GSG projects are using FAT boot ONLY.  
 * For quick start demo.  
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |
@@ -19,7 +18,7 @@ Notice that images for GSG projects are using FAT boot ONLY.
 | boot.bin     |[`Download`](#) |[`Download`](#) |[`Download`](#) |
 | devicetree   |[`Download`](#) |[`Download`](#) |[`Download`](#) |
 | kernel       |[`Download`](#) |[`Download`](#) |[`Download`](#) |
-| rootfs (FAT) |[`Download`](#) |[`Download`](#) |[`Download`](#) |
+| rootfs (EXT) |[`Download`](#) |[`Download`](#) |[`Download`](#) |
 | sw-lib       | `N/A` | `N/A` | `N/A` |
 | sw-app       | `N/A` | `N/A` | `N/A` |
 
@@ -31,7 +30,7 @@ Notice that images for GSG projects are using FAT boot ONLY.
 | fsbl         |[`Download`](#) |[`Download`](#) |[`Download`](#) |
 | u-boot (FAT) |[`Download`](#) |[`Download`](#) |[`Download`](#) |
 | u-boot (EXT) |[`Download`](#) |[`Download`](#) |[`Download`](#) |
-| rootfs (EXT) |[`Download`](#) |[`Download`](#) |[`Download`](#) |
+| rootfs (FAT) |[`Download`](#) |[`Download`](#) |[`Download`](#) |
 
 ###Target  
 1. Setup a minimum embedded system with Linux.

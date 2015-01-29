@@ -1,7 +1,8 @@
 ###Intro  
 This project set intends to show the availability of certain transceivers on the boards, using Xilinx IBERT tools.
 
-_Demo runs in **Vivado hardware manager**._  
+_Demo runs directly with JTAG downloading in **Xilinx Vivado HW Manager**._  
+_Boot image with FSBL board clock setup may be necessary, depending on the design._  
 
 ###Project List  
 | Board | Project |
@@ -11,7 +12,6 @@ _Demo runs in **Vivado hardware manager**._
 |ONetSwitch45|[ons45-gsg-2-gt_ibert](https://github.com/MeshSr/onetswitch45/tree/master/ons45-gsg-2-gt_ibert)|
 
 ###Pre-Built Images  
-Notice that in IBERT project, we use boot.bin for board clock setup while the FPGA bitfile for directly JTAG downloading.  
 * For quick start demo.  
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |

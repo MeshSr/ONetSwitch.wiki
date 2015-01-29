@@ -1,7 +1,7 @@
 ###Intro  
 This project set sets up a PCIe Root Complex inside the Zynq PL, communicating with an external Wireless NIC as a demo, to show the example PCIe enumeration and the link.  
 
-_Demo runs as a **standalone programme** instead of u-boot._  
+_Demo runs a **Bare-Metal App.** instead of u-boot after the FPGA programming._  
 
 ###Project List  
 | Board | Project |
@@ -11,7 +11,6 @@ _Demo runs as a **standalone programme** instead of u-boot._
 |ONetSwitch45|[ons45-gsg-4-pcie_rc_test](https://github.com/MeshSr/onetswitch45/tree/master/ons45-gsg-4-pcie_rc_test)|
 
 ###Pre-Built Images  
-Notice that images for GSG projects are using FAT boot ONLY.  
 * For quick start demo.  
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |
@@ -32,7 +31,7 @@ Notice that images for GSG projects are using FAT boot ONLY.
 | u-boot (FAT) | `N/A` | `N/A` | `N/A` |
 | u-boot (EXT) | `N/A` | `N/A` | `N/A` |
 | rootfs (EXT) | `N/A` | `N/A` | `N/A` |
-| misc         | `N/A` |[`Download`](#) |[`Download`](#) |
+| bare-metal   | `N/A` |[`Download`](#) |[`Download`](#) |
 
 ###Target  
 1.
