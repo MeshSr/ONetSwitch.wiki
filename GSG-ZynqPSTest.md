@@ -15,10 +15,10 @@ _Demo runs at **Linux** level, and **Xilinx SDK GDB** is used._
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |
 | ----         |:------------:|:------------:|:------------:|
-| boot.bin     |[`Download`](#) |[`Download`](#) |[`Download`](#) |
-| devicetree   |[`Download`](#) |[`Download`](#) |[`Download`](#) |
-| kernel       |[`Download`](#) |[`Download`](#) |[`Download`](#) |
-| rootfs (EXT) |[`Download`](#) |[`Download`](#) |[`Download`](#) |
+| boot.bin     |[`Download`](https://github.com/MeshSr/onetswitch20/blob/master/ons20-gsg-1-procsys/ready-to-download/boot.bin) |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-1-procsys/ready-to-download/boot.bin) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-gsg-1-procsys/ready-to-download/boot.bin) |
+| devicetree   |[`Download`](https://github.com/MeshSr/onetswitch20/blob/master/ons20-gsg-1-procsys/ready-to-download/devicetree.dtb) |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-1-procsys/ready-to-download/devicetree.dtb) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-gsg-1-procsys/ready-to-download/devicetree.dtb) |
+| kernel       |[`Download`](https://github.com/MeshSr/common-bin/blob/master/kernel/uImage) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/kernel/uImage) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/kernel/uImage) |
+| rootfs (EXT) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/EXT.tar.gz) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/EXT.tar.gz) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/EXT.tar.gz) |
 | sw-lib       | `N/A` | `N/A` | `N/A` |
 | sw-app       | `N/A` | `N/A` | `N/A` |
 
@@ -26,11 +26,11 @@ _Demo runs at **Linux** level, and **Xilinx SDK GDB** is used._
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |
 | ----         |:------------:|:------------:|:------------:|
-| system.bit   |[`Download`](#) |[`Download`](#) |[`Download`](#) |
-| fsbl         |[`Download`](#) |[`Download`](#) |[`Download`](#) |
-| u-boot (FAT) |[`Download`](#) |[`Download`](#) |[`Download`](#) |
-| u-boot (EXT) |[`Download`](#) |[`Download`](#) |[`Download`](#) |
-| rootfs (FAT) |[`Download`](#) |[`Download`](#) |[`Download`](#) |
+| system.bit   |[`Download`](https://github.com/MeshSr/onetswitch20/blob/master/ons20-gsg-1-procsys/ready-to-download/res/onetswitch_top.bit) |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-1-procsys/ready-to-download/res/onetswitch_top.bit) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-gsg-1-procsys/ready-to-download/res/onetswitch_top.bit) |
+| fsbl         |[`Download`](https://github.com/MeshSr/common-bin/blob/master/fsbl/fsbl-ons20.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/fsbl/fsbl-ons30.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/fsbl/fsbl-ons45.elf) |
+| u-boot (FAT) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons20-ram.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons30-ram.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons45-ram.elf) |
+| u-boot (EXT) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons20-ext.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons30-ext.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons45-ext.elf) |
+| rootfs (FAT) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/uramdisk.image.gz) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/uramdisk.image.gz) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/uramdisk.image.gz) |
 
 ###Target  
 1. Setup a minimum embedded system with Linux.

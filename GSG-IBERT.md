@@ -16,8 +16,8 @@ _Boot image with FSBL board clock setup may be necessary, depending on the desig
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |
 | ----         |:------------:|:------------:|:------------:|
-| boot.bin     |`N/A` |[`Download`](#) |`N/A` |
-| system.bit   |`N/A` |[`Download`](#) |[`Download`](#) |
+| boot.bin     |`N/A` |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-2-gt_ibert/ready-to-download/boot.bin) |`N/A` |
+| system.bit   |`N/A` |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-2-gt_ibert/ready-to-download/res/onetswitch_top.bit) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-gsg-2-gt_ibert/ready-to-download/res/onetswitch_top.bit) |
 
 ###Target  
 1. Verify the quality of the signal from/to each transceiver by sending PRBS.  

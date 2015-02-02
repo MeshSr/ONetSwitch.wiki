@@ -15,7 +15,7 @@ _Demo runs a **Bare-Metal App.** instead of u-boot after the FPGA programming._
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |
 | ----         |:------------:|:------------:|:------------:|
-| boot.bin     | `N/A` |[`Download`](#) |[`Download`](#) |
+| boot.bin     | `N/A` |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-4-pcie_rc_test/ready-to-download/boot.bin) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-gsg-4-pcie_rc_test/ready-to-download/boot.bin) |
 | devicetree   | `N/A` | `N/A` | `N/A` |
 | kernel       | `N/A` | `N/A` | `N/A` |
 | rootfs (FAT) | `N/A` | `N/A` | `N/A` |
@@ -26,12 +26,12 @@ _Demo runs a **Bare-Metal App.** instead of u-boot after the FPGA programming._
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |
 | ----         |:------------:|:------------:|:------------:|
-| system.bit   | `N/A` |[`Download`](#) |[`Download`](#) |
-| fsbl         | `N/A` |[`Download`](#) |[`Download`](#) |
+| system.bit   | `N/A` |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-4-pcie_rc_test/ready-to-download/res/onetswitch_top.bit) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-gsg-4-pcie_rc_test/ready-to-download/res/onetswitch_top.bit) |
+| fsbl         | `N/A` |[`Download`](https://github.com/MeshSr/common-bin/blob/master/fsbl/fsbl-ons30.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/fsbl/fsbl-ons45.elf) |
 | u-boot (FAT) | `N/A` | `N/A` | `N/A` |
 | u-boot (EXT) | `N/A` | `N/A` | `N/A` |
 | rootfs (EXT) | `N/A` | `N/A` | `N/A` |
-| bare-metal   | `N/A` |[`Download`](#) |[`Download`](#) |
+| bare-metal   | `N/A` |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-4-pcie_rc_test/ready-to-download/res/pcie_rc_enum.elf) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-gsg-4-pcie_rc_test/ready-to-download/res/pcie_rc_enum.elf) |
 
 ###Target  
 1.

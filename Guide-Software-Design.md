@@ -30,7 +30,7 @@ Notice that the generated file 'u-boot' should be renamed with .elf extension. A
 mv u-boot u-boot-<any suffix>.elf
 ```
 
-The official u-boot for ONetSwitch is derived from [Xilinx u-boot](https://github.com/Xilinx/u-boot-xlnx). For details please refer to the [u-boot](#) wiki.
+The official u-boot for ONetSwitch is derived from [Xilinx u-boot](https://github.com/Xilinx/u-boot-xlnx). For details please refer to the [u-boot](https://github.com/MeshSr/wiki/wiki/UBoot) wiki.
 
 ###Build and Modify Rootfs
 Please refer to Xilinx Wiki [Build and Modify a Rootfs](http://www.wiki.xilinx.com/Build+and+Modify+a+Rootfs).  
@@ -42,7 +42,7 @@ Changes has been done on the original tcl-generated .dts when the ONetSwitch and
 ```bash
 <path-to-kernel-src>/script/dtc/dtc -I dts -O dtb -o devicetree.dtb devicetree.dts
 ```
-The modification on the devicetree is closely related to the board hardware and the driver support. Please refer to our [Linux kernel](#) wiki for more information.  
+The modification on the devicetree is closely related to the board hardware and the driver support. Please refer to our [Linux kernel](https://github.com/MeshSr/wiki/wiki/LinuxKernel) wiki for more information.  
 
 ###Build Linux Kernel
 This step must be done in a Linux environment.  
@@ -56,4 +56,4 @@ cp -p arch/arm/configs/meshsr_ons_defconfig .config
 make uImage UIMAGE_LOADADDR=0x8000 ARCH=arm CROSS_COMPILE=arm-xilinx-linux-gnueabi-
 ```
 
-The official Linux kernel for ONetSwitch is derived from [Xilinx Linux](https://github.com/Xilinx/linux-xlnx). For details please refer to the [Linux kernel](#) wiki.
+The official Linux kernel for ONetSwitch is derived from [Xilinx Linux](https://github.com/Xilinx/linux-xlnx). For details please refer to the [Linux kernel](https://github.com/MeshSr/wiki/wiki/LinuxKernel) wiki.

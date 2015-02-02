@@ -72,7 +72,7 @@ The Zynq hardware design generates the system.bit, defining the ARM CPU settings
 * Generate the bitstream
 * Export the hardware design to SDK
 
-The entire process is implemented in Xilinx Vivado tool. See more information in our [Hardware Design Guide](#).  
+The entire process is implemented in Xilinx Vivado tool. See more information in our [Hardware Design Guide](https://github.com/MeshSr/wiki/wiki/Guide-Hardware-Design).  
 
 #####Zynq Software Design
 The Zynq software design introduces several steps to build up an entire embedded system, from boot loader to Linux kernel, including
@@ -82,7 +82,7 @@ The Zynq software design introduces several steps to build up an entire embedded
 * Device tree
 * Linux kernel  
 
-The process needs Xilinx SDK, and working environment in Linux with cross compiler installed. See more information in our [Software Design Guide](#).  
+The process needs Xilinx SDK, and working environment in Linux with cross compiler installed. See more information in our [Software Design Guide](https://github.com/MeshSr/wiki/wiki/Guide-Software-Design).  
 
 #####Application Design
 _more information's coming soon.._  

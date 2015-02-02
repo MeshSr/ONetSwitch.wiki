@@ -36,4 +36,4 @@ ONetSwitch30 is based on the Xilinx ZynqTM-7000 SoC, and mainly adopts the Gigab
 ![](https://github.com/MeshSr/wiki/blob/master/images/ons30-hw-layout-2.png)  
 
 ###Specification
-For details of the board hardware, please download the [ONetSwitch30 Hardware User Guide](#).
+For details of the board hardware, please download the [ONetSwitch30 Hardware User Guide](https://github.com/MeshSr/wiki/blob/master/doc/msr-ons30-hwug.pdf).

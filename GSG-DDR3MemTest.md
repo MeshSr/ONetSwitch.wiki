@@ -15,7 +15,7 @@ _Demo runs at **u-boot** level._
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |
 | ----         |:------------:|:------------:|:------------:|
-| boot.bin     | `N/A` |[`Download`](#) | `N/A` |
+| boot.bin     | `N/A` |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-5-mddr_test/ready-to-download/boot.bin) | `N/A` |
 | devicetree   | `N/A` | `N/A` | `N/A` |
 | kernel       | `N/A` | `N/A` | `N/A` |
 | rootfs (FAT) | `N/A` | `N/A` | `N/A` |
@@ -26,10 +26,10 @@ _Demo runs at **u-boot** level._
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |
 | ----         |:------------:|:------------:|:------------:|
-| system.bit   | `N/A` |[`Download`](#) | `N/A` |
-| fsbl         | `N/A` |[`Download`](#) | `N/A` |
-| u-boot (FAT) | `N/A` |[`Download`](#) | `N/A` |
-| u-boot (EXT) | `N/A` |[`Download`](#) | `N/A` |
+| system.bit   | `N/A` |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-5-mddr_test/ready-to-download/res/onetswitch_top.bit) | `N/A` |
+| fsbl         | `N/A` |[`Download`](https://github.com/MeshSr/common-bin/blob/master/fsbl/fsbl-ons30.elf) | `N/A` |
+| u-boot (FAT) | `N/A` |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons30-ram.elf) | `N/A` |
+| u-boot (EXT) | `N/A` |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons30-ext.elf) | `N/A` |
 | rootfs (EXT) | `N/A` | `N/A` | `N/A` |
 
 ###Design Target  
