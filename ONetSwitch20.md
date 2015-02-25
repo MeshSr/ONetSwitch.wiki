@@ -30,4 +30,4 @@ ONetSwitch20 adopts the Xilinx ZynqTM-7000 as the All Programmable CPU, and the 
 ![](https://github.com/MeshSr/wiki/blob/master/images/ons20-hw-block-2.png)  
 
 ###Specification
-For details of the board hardware, please download the [ONetSwitch20 Hardware User Guide](#).
+For details of the board hardware, please download the [ONetSwitch20 Hardware User Guide](https://github.com/MeshSr/wiki/blob/master/doc/msr-ons20-hwug.pdf).

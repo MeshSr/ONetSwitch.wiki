@@ -36,4 +36,4 @@ ONetSwitch45 is based on the Xilinx ZynqTM-7000 SoC, adopts the Gigabit ports an
 ![](https://github.com/MeshSr/wiki/blob/master/images/ons45-hw-layout-2.png)  
 
 ###Specification
-For details of the board hardware, please download the [ONetSwitch45 Hardware User Guide](#).
+For details of the board hardware, please download the [ONetSwitch45 Hardware User Guide](https://github.com/MeshSr/wiki/blob/master/doc/msr-ons45-hwug.pdf).
