@@ -48,7 +48,10 @@ _Demo runs at **u-boot** level._
 ![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/img-wiki-spacer.png)  
 
 ###Design Outline  
-1.  
+1. Create a simple ZYNQ7 Processing System following the board specific [guide](#).  
+2. Instantiate 1x AXI Ethernet IP as the master, which includes the MMCM, while 3x AXI Ethernet as the slaves.  
+3. Use the AXI GP for the Zynq PS to manage all the AXI ETH (MAC). Connect 
+4.
 
 ###Demo  
 * Prepare the images in SD/TF card, or download the pre-built ones.

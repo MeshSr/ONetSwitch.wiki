@@ -48,7 +48,7 @@ In this example, some runtime libs are required so the sw-lib is copied as well.
 
 | File | Repo | Link |
 | ---- | ---- | ---- |
-| rootfs (EXT) | common-bin | [rootfs/EXT.tar.gz](https://github.com/MeshSr/common-bin/blob/master/rootfs/EXT.tar.gz) |
+| rootfs (EXT) | common-bin | [rootfs/rootfs_ext4.tar.gz](https://github.com/MeshSr/common-bin/blob/master/rootfs/rootfs_ext4.tar.gz) |
 | sw-lib | common-bin | [lib/*](https://github.com/MeshSr/common-bin/tree/master/lib)|
 | sw-app | common-bin | [ofs-sw/*](https://github.com/MeshSr/common-bin/tree/master/ofs-sw) |
 

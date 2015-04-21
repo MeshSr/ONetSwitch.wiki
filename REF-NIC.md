@@ -19,7 +19,7 @@ _Demo runs at **Linux** level._
 | boot.bin     |[`Download`](https://github.com/MeshSr/onetswitch20/blob/master/ons20-app11-ref_nic/ready-to-download/boot.bin) |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-app11-ref_nic/ready-to-download/boot.bin) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-app11-ref_nic/ready-to-download/boot.bin) |
 | devicetree   |[`Download`](https://github.com/MeshSr/onetswitch20/blob/master/ons20-app11-ref_nic/ready-to-download/devicetree.dtb) |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-app11-ref_nic/ready-to-download/devicetree.dtb) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-app11-ref_nic/ready-to-download/devicetree.dtb) |
 | kernel       |[`Download`](https://github.com/MeshSr/common-bin/blob/master/kernel/uImage) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/kernel/uImage) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/kernel/uImage) |
-| rootfs (EXT) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/EXT.tar.gz) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/EXT.tar.gz) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/EXT.tar.gz) |
+| rootfs (EXT) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/rootfs_ext4.tar.gz) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/rootfs_ext4.tar.gz) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/rootfs_ext4.tar.gz) |
 | sw-lib       | `N/A` | `N/A` | `N/A` |
 | sw-app       | `N/A` | `N/A` | `N/A` |
 
