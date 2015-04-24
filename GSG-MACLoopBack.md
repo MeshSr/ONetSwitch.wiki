@@ -49,8 +49,8 @@ _Demo runs at **u-boot** level._
 
 ###Design Outline  
 1. Create a simple ZYNQ7 Processing System following the board specific [guide](#).  
-2. Instantiate 1x AXI Ethernet IP as the master, which includes the MMCM, while 3x AXI Ethernet as the slaves.  
-3. Use the AXI GP for the Zynq PS to manage all the AXI ETH (MAC). Connect 
+2. Add 1x AXI Ethernet IP with the _Shared Logic_, which instantiates the quad PLL, the MMCM, and the IDELAYCTRL. Add another 3x AXI Ethernet without the _Shared Logic_.  
+3. Instantiate Use the AXI GP for the Zynq PS to manage all the AXI ETH (MAC).  
 4.
 
 ###Demo  

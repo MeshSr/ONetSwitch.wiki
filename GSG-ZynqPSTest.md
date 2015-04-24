@@ -64,9 +64,9 @@ List of the targets in SDK MemoryTest.
 ![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/img-wiki-spacer.png)  
 
 ###Design Outline  
-1. Create a minimum ZYNQ7 Processing System IP in Vivado block design, generate the wrapper and implement the design, get the final bitfile.  
-2. Export the hardware design for SDK, create a new FSBL project using the template, add the configuration for the clock generator according to the [guide](#), build the FSBL for the .elf file.
-3. Add and then build the PeripheralTest and MemoryTest using templates in SDK.  
+1. `VVD` Create a _Processing System 7_ with [board specific configuration](#), generate the wrapper, implement the design for the FPGA bitfile, then export the design to SDK.  
+2. `SDK` Create project using the FSBL template, add the configuration for the clock generator according to the [guide](#), build the FSBL for the .elf file.
+3. `SDK` Create projects using the PeripheralTest and MemoryTest templates.  
 
 ###Demo  
 * Prepare the images in SD/TF card, or download the pre-built ones.
