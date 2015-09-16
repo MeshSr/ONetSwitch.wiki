@@ -53,4 +53,4 @@ _Demo runs at **u-boot** level._
 * Reset it with button SW5 and then release the reset, the calibration-done would recover.
 * Read/Write the DDR3 by typing the md/mw command in the u-boot.
 
-![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/gsg-demo/ons30-ddr3-rw.png)
+![](https://github.com/MeshSr/wiki/blob/master/images/gsg-demo/ons30-ddr3-rw.png)

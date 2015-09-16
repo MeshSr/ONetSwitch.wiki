@@ -1,7 +1,7 @@
 ###Overview  
 A bottom-up approach is recommended when developing on the Xilinx Zynq SoC-based  ONetSwitch. The figure shows a typical hierarchy of the system.
 
-![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/img-wiki-spacer.png)
+![](https://github.com/MeshSr/wiki/blob/master/images/img-wiki-spacer.png)
 
 For any layer or component in this hierarchy, you can either download the pre-built images for quick use, or modify then generate it by yourself in the way described below.  
 

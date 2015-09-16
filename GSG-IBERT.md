@@ -27,10 +27,10 @@ _Boot image with FSBL board clock setup may be necessary, depending on the desig
 
 ###Block Diagram
 * ONetSwitch30  
-![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/gsg-demo/ons30-ibert-blockdiag.png)  
+![](https://github.com/MeshSr/wiki/blob/master/images/gsg-demo/ons30-ibert-blockdiag.png)  
 
 * ONetSwitch45  
-![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/gsg-demo/ons45-ibert-blockdiag.png)  
+![](https://github.com/MeshSr/wiki/blob/master/images/gsg-demo/ons45-ibert-blockdiag.png)  
 
 ###Design Outline  
 1. Follow the steps described in [Xilinx PG132](#) to generate the GTX Quad according to the board hardware specifications. Notice to use the correct refclk for the Quad.  

@@ -46,7 +46,7 @@ _Demo runs at **u-boot** level._
 4. Verify the Gigabit Ethernet interfaces on the board.
 
 ###Block Diagram  
-![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/gsg-demo/ons-macloop-blockdiag.png)  
+![](https://github.com/MeshSr/wiki/blob/master/images/gsg-demo/ons-macloop-blockdiag.png)  
 
 ###Design Outline  
 1. `VVD` Create a simple ZYNQ7 system with _Processing System 7_ and _Processor System Reset Module_.  
@@ -64,7 +64,7 @@ _Demo runs at **u-boot** level._
   * (For ONS30) [vsc8574-setup.tcl](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-3-4x_loopmac/ready-to-download/res/vsc8574-setup.tcl) should be used.  
   * (For ONS45) [bcm5464_delay_mode.tcl](https://github.com/MeshSr/onetswitch45/blob/master/ons45-gsg-3-4x_loopmac/ready-to-download/res/bcm5464_delay_mode.tcl) should be used to adjust the delay mode.  
 * Check the statistic counters - all zeros.  
-![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/gsg-demo/ons-macloop-cnt-before.png)  
+![](https://github.com/MeshSr/wiki/blob/master/images/gsg-demo/ons-macloop-cnt-before.png)  
 * Send certain number of packets from the generator and capture them on the monitor.  
 * Check the statistic counters - the Rx/Tx counters from all the MACs and the generator/monitor should be the same.  
-![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/gsg-demo/ons-macloop-cnt-after.png)  
+![](https://github.com/MeshSr/wiki/blob/master/images/gsg-demo/ons-macloop-cnt-after.png)  

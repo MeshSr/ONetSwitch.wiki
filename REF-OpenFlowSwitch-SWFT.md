@@ -39,7 +39,7 @@ _Demo runs at **Linux** level._
 
 ###Block Diagram  
 
-![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/img-wiki-spacer.png)  
+![](https://github.com/MeshSr/wiki/blob/master/images/img-wiki-spacer.png)  
 
 ###Design Outline  
 1.

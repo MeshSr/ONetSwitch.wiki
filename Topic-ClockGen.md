@@ -5,6 +5,6 @@ An [evaluation software](http://www.analog.com/en/design-center/evaluation-hardw
 
 ###Configuration
 * ONetSwitch30  
-![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/gsg-demo/ons30-ad9516-cfg.png)  
+![](https://github.com/MeshSr/wiki/blob/master/images/gsg-demo/ons30-ad9516-cfg.png)  
 * ONetSwitch45  
-![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/gsg-demo/ons45-ad9516-cfg.png)  
+![](https://github.com/MeshSr/wiki/blob/master/images/gsg-demo/ons45-ad9516-cfg.png)  

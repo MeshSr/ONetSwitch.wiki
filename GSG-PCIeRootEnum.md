@@ -39,7 +39,7 @@ _Demo runs a **Bare-Metal App.** instead of u-boot after the FPGA programming._
 3. Show the process of PCIe enumeration, implementing a PCIe root complex in Zynq PL.  
 
 ###Block Diagram  
-![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/gsg-demo/ons-minipcie-enum-blockdiag.png)  
+![](https://github.com/MeshSr/wiki/blob/master/images/gsg-demo/ons-minipcie-enum-blockdiag.png)  
 
 ###Design Outline  
 1. `VVD` Create a simple ZYNQ7 system with _Processing System 7_ and _Processor System Reset Module_.  
@@ -52,7 +52,7 @@ _Demo runs a **Bare-Metal App.** instead of u-boot after the FPGA programming._
 ###Demo  
 * Prepare the images in SD/TF card, or download the pre-built ones.
 * Put an Atheros AR9380 WNIC into the mini PCIe slot. (For ONS30) Connect J7 to J14 with a SATA cable.  
-![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/gsg-demo/ons30-minipcie-enum-setup.png)  
+![](https://github.com/MeshSr/wiki/blob/master/images/gsg-demo/ons30-minipcie-enum-setup.png)  
 * Power on the board, check the log printed by pcie_rc_enum.elf, notice that the vendor ID for Xilinx is 0x10EE and for Atheros is 0x168C.  
 
 ```  
