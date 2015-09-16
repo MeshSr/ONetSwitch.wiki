@@ -1,5 +1,6 @@
 ###Intro  
 This project set implements a minimum Zynq PS block with basic board settings, using templates provided by the SDK to test all peripherals and the DDR3 memory on the CPU side.  
+Get the Zynq Processing System, particularly the PS Ethernet, verified.  
 
 _Demo runs at **Linux** level, and **Xilinx SDK GDB** is used._  
 
@@ -36,7 +37,7 @@ _Demo runs at **Linux** level, and **Xilinx SDK GDB** is used._
 1. Setup a minimum embedded system with Linux.
 2. Finish the peripheral test and memory test using SDK templates.
 3. Generate the FSBL, with optional configuration for the on-board clock generator.
-4. Verify the PS Ethernet.
+4. Verify the Zynq Processing System, particularly the PS Ethernet.
 
 List of the targets in SDK PeripheralTest.  
 
@@ -59,12 +60,9 @@ List of the targets in SDK MemoryTest.
 | PS DDR3 | DDR Wr/Rd in 32- 16- and 8-bit |
 | PS RAM  | RAM Wr/Rd in 32- 16- and 8-bit |
 
-###Block Diagram  
-
-![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/img-wiki-spacer.png)  
-
 ###Design Outline  
-1. `VVD` Create a _Processing System 7_ with [board specific configuration](#), generate the wrapper, implement the design for the FPGA bitfile, then export the design to SDK.  
+1. `VVD` Create a _Processing System 7_ with [board specific configuration](#), add _Processor System Reset Module_ for resetting logics.
+2. `VVD` Generate the wrapper, implement the design for the FPGA bitfile, then export the design to SDK.  
 2. `SDK` Create project using the FSBL template, add the configuration for the clock generator according to the [guide](#), build the FSBL for the .elf file.
 3. `SDK` Create projects using the PeripheralTest and MemoryTest templates.  
 

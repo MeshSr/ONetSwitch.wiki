@@ -32,22 +32,25 @@ _Demo runs at **u-boot** level._
 | u-boot (EXT) | `N/A` |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons30-ext.elf) | `N/A` |
 | rootfs (EXT) | `N/A` | `N/A` | `N/A` |
 
-###Design Target  
+###Target  
 1. Check the calibration-done signal for PL DDR3.  
-2. Write/read the DDR3 using u-boot commands.  
-
-###Block Diagram  
-
-![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/img-wiki-spacer.png)  
+2. Read/Write the DDR3 using u-boot commands.  
 
 ###Design Outline  
-1.  
+1. `VVD` Create a simple ZYNQ7 system with _Processing System 7_ and _Processor System Reset Module_.  
+2. `VVD` Add a _Memory Interface Generator_ with the DDR pin assignment specified in the hardware spec.
+3. `VVD` Manage the generated DDR3 controller with an AXI GP interface, using _AXI Interconnect_.  
+4. `VVD` Button and LED indicators  
+  * SW5: Manual reset.
+  * DS8: 125MHz clock from the Processing System.
+  * DS9: MMCM lock, active high.
+  * DS10: calibration-done, active high.
+  * DS11: system reset, active low.  
 
 ###Demo  
 * Prepare the images in SD/TF card, or download the pre-built ones.
+* Check the LEDs, especially DS9 MMCM lock then DS10 the calibration should be done.
+* Reset it with button SW5 and then release the reset, the calibration-done would recover.
+* Read/Write the DDR3 by typing the md/mw command in the u-boot.
 
-```  
-*** example ***
-
-
-```  
+![](https://github.com/myazzurro/meshsr-wiki/blob/master/images/gsg-demo/ons30-ddr3-rw.png)
