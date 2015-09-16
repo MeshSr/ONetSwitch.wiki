@@ -4,6 +4,23 @@ This design runs cross-compiled OpenFlow vSwitch ([CPqD ofsoftswitch13](#)) simp
 
 _Demo runs at **Linux** level._  
 
+###Features  
+
+| Feature | Description |
+| -       | -           |
+| Network STD.    | IEEE 802.3，IEEE 802.3u，IEEE 802.3ab |
+| Physical Layer  | 1. 1000/100/10Mbps Copper RJ45|
+|                 | 2. support Auto MDIX, support Auto Neg. |
+| DataLink Layer  | 1. RGMII(ONS45 ONS20)/SGMII(ONS30) |
+|                 | 2. support Promiscuous Mode (default promiscuous) |
+|                 | 3. support MDIO management to all PHYs |
+| Switch Method   | Store-and-Forward |
+| Switch Rate     | ~200Mbps(by CPU single core@800MHz) |
+| OpenFlow        | v1.3 |
+| Flow Table      | Multiple, pipelined, default 64 |
+| Meter Table     | Supported |
+| Match Fields    | All OF1.3 fields |
+
 ###Project List  
 | Board | Project |
 | ----- | ------- |
