@@ -6,7 +6,7 @@ _Demo runs at **Linux** level._
 
 ###Features  
 | Feature | Description |
-| -       | -           |
+| ------- | ----------- |
 | Network STD.    | IEEE 802.3, IEEE 802.3u, IEEE 802.3ab |
 | Physical Layer  | 1. 1000/100/10Mbps Copper RJ45|
 |                 | 2. support Auto MDIX, support Auto Neg. |
@@ -61,19 +61,40 @@ _Demo runs at **Linux** level._
 
 
 ###Block Diagram  
+* System level  
+HW FT = Hardware-implemented Flow Table  
+SW FT = Software-implemented Flow Table  
+We allow n stages of logical flow tables to be mapped into m stages of physical flow tables, in order to get better flexibility. The physical FTs can be either software-implemented or hardware-implemented.  
+When implementing HW FTs, the hardware abstraction layer translates the software logic into the values of hardware registers.
 
 ![](https://github.com/MeshSr/wiki/blob/master/images/app-demo/ons-ofshw-sysview.png)  
+
+* FPGA Diagram
+
 ![](https://github.com/MeshSr/wiki/blob/master/images/app-demo/ons-ofshw-blockdiag.png)  
 
 ###Design Outline  
+> _More details coming soon.._  
 
-####Core Design
+####Core Design  
+> _More details coming soon.._  
+
 ![](https://github.com/MeshSr/wiki/blob/master/images/app-demo/ons-ofshw-core.png)  
 
 ###Demo  
-* Prepare the images in SD/TF card, or download the pre-built ones.
+* Prepare the images in SD/TF card, following the instructions [here](https://github.com/MeshSr/wiki/wiki/Demo-OpenFlowSwitch).  
+* Setup the topo like below.  
+
+![](https://github.com/MeshSr/wiki/blob/master/images/app-demo/ons-ofs-topo-dpctl.png)  
+
+* Without connecting to any controller, manually send entries to enable the bidirectional communication between the two PCs.  
 
 ```  
 *** example ***
 
+zynq> <ofsoftswitch-path>/utilities/dpctl tcp:127.0.0.1:6632 flow-mod cmd=add,table=0,prio=1 in_port=1 apply:output=2
+zynq> <ofsoftswitch-path>/utilities/dpctl tcp:127.0.0.1:6632 flow-mod cmd=add,table=0,prio=0 in_port=2 apply:output=1
+
 ```  
+
+* Ping each other, should get the response.
