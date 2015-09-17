@@ -81,8 +81,30 @@ When implementing HW FTs, the hardware abstraction layer translates the software
 
 ![](https://github.com/MeshSr/wiki/blob/master/images/app-demo/ons-ofshw-core.png)  
 
+###Address Map  
+####Base Address  
+For Zynq PS address map, please refer to Appx. B of [Xilinx UG585](#).  
+For MAC and DMA register offset and description, please refer to [Xilinx PG138](#) and [Xilinx PG021](#).  
+
+| ONS20/30/45   | BaseAddr   | Notes |
+| -----------   | --------   | ----- |
+| axi_dma0      | 0x40400000 | |
+| axi_ethernet0 | 0x43c00000 | eth1, MDIO master |
+| axi_ethernet1 | 0x43c40000 | eth2 |
+| axi_ethernet2 | 0x43c80000 | eth3 |
+| axi_ethernet3 | 0x43cc0000 | eth4 |
+| packet_pipeline | 0x48000000 | range to 0x48ffffff |
+
+####Register Map  
+
+####Register Description  
+
+####Sample Configurations  
+
 ###Demo  
-* Prepare the images in SD/TF card, following the instructions [here](https://github.com/MeshSr/wiki/wiki/Demo-OpenFlowSwitch).  
+This is a demo without any controller in the scenario. Here's another page showing [how to run with RYU applications](https://github.com/MeshSr/wiki/wiki/Run-RYU-Buildin-App).  
+
+* Prepare the images in SD/TF card, following the instructions [here](https://github.com/MeshSr/wiki/wiki/Run-RYU-Buildin-App).  
 * Setup the topo like below.  
 
 ![](https://github.com/MeshSr/wiki/blob/master/images/app-demo/ons-ofs-topo-dpctl.png)  
