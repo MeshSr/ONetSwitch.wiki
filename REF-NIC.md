@@ -5,10 +5,9 @@ This design should be considered as the most fundamental application when using 
 _Demo runs at **Linux** level._  
 
 ###Features  
-
 | Feature | Description |
 | -       | -           |
-| Network STD.    | IEEE 802.3，IEEE 802.3u，IEEE 802.3ab |
+| Network STD.    | IEEE 802.3, IEEE 802.3u, IEEE 802.3ab |
 | Physical Layer  | 1. 1000/100/10Mbps Copper RJ45|
 |                 | 2. support Auto MDIX, support Auto Neg. |
 | DataLink Layer  | 1. RGMII(ONS45 ONS20)/SGMII(ONS30) |
@@ -16,7 +15,6 @@ _Demo runs at **Linux** level._
 |                 | 3. support MDIO management to all PHYs |
 
 ###Project List  
-
 | Board | Project |
 | ----- | ------- |
 |ONetSwitch20|[ons20-app11-ref_nic](https://github.com/MeshSr/onetswitch20/tree/master/ons20-app11-ref_nic)|
@@ -52,8 +50,7 @@ _Demo runs at **Linux** level._
 
 ###Design Outline  
 ####Clocks  
-
-|   | Description |
+| Freq.  | Description |
 | - | -           |
 | 125MHz | PS FCLK0. Main clock for data path, especially the AXI4-Stream. |
 | 75MHz  | PS FCLK1. Main clock for control i/f, especially the AXI4-Lite. |

@@ -5,10 +5,9 @@ This design implements a traditional Layer-2 switch at Zynq PL, running without 
 _Demo runs at **u-boot** level._  
 
 ###Features  
-
 | Feature | Description |
 | -       | -           |
-| Network STD.    | IEEE 802.3，IEEE 802.3u，IEEE 802.3ab |
+| Network STD.    | IEEE 802.3, IEEE 802.3u, IEEE 802.3ab |
 | Physical Layer  | 1. 1000/100/10Mbps Copper RJ45|
 |                 | 2. support Auto MDIX, support Auto Neg. |
 | DataLink Layer  | 1. RGMII(ONS45 ONS20)/SGMII(ONS30) |
@@ -63,8 +62,7 @@ _Demo runs at **u-boot** level._
 
 ###Design Outline  
 ####Clocks  
-
-|   | Description |
+| Freq.  | Description |
 | - | -           |
 | 125MHz | PS FCLK0. Main clock for data path, especially the AXI4-Stream. |
 | 75MHz  | PS FCLK1. Main clock for control i/f, especially the AXI4-Lite. |
@@ -75,7 +73,7 @@ _Demo runs at **u-boot** level._
 The system reset is from _Processor System Reset Module_ and synchronized with the slowest clock, normally the 75MHz PS FCLK1.  
 
 ####Interrupts  
-Total 4. One interrupts per _AXI Ethernet_ i.e. MAC.   
+Total 4. One interrupts per _AXI Ethernet_ i.e. MAC.
 
 ####Core Design  
 

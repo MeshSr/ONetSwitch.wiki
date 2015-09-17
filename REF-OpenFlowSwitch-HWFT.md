@@ -5,10 +5,9 @@ This design achieves a hardware accelerated OpenFlow switch, using multiple stag
 _Demo runs at **Linux** level._  
 
 ###Features  
-
 | Feature | Description |
 | -       | -           |
-| Network STD.    | IEEE 802.3，IEEE 802.3u，IEEE 802.3ab |
+| Network STD.    | IEEE 802.3, IEEE 802.3u, IEEE 802.3ab |
 | Physical Layer  | 1. 1000/100/10Mbps Copper RJ45|
 |                 | 2. support Auto MDIX, support Auto Neg. |
 | DataLink Layer  | 1. RGMII(ONS45 ONS20)/SGMII(ONS30) |
