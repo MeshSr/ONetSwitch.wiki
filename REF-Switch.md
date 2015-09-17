@@ -63,7 +63,7 @@ _Demo runs at **u-boot** level._
 ###Design Outline  
 ####Clocks  
 | Freq.  | Description |
-| - | -           |
+| ------ | ----------- |
 | 125MHz | PS FCLK0. Main clock for data path, especially the AXI4-Stream. |
 | 75MHz  | PS FCLK1. Main clock for control i/f, especially the AXI4-Lite. |
 | 200MHz | PS FCLK2. Aux. clock for delay ctrl in ONS20/ONS45 RGMII. |
@@ -83,8 +83,8 @@ Total 4. One interrupts per _AXI Ethernet_ i.e. MAC.
 For Zynq PS address map, please refer to Appx. B of [Xilinx UG585](#).  
 For MAC register offset and description, please refer to [Xilinx PG138](#).  
 
-| ONS20/30/45 | - | BaseAddr | Notes |
-| -     | -            | -          | - |
+| ONS20/30/45 |    | BaseAddr | Notes |
+| ----------- | -- | -------- | ----- |
 | axi_ethernet0 | eth1 | 0x43c00000 | MDIO bus master |
 | axi_ethernet1 | eth2 | 0x43c40000 | |
 | axi_ethernet2 | eth3 | 0x43c80000 | |

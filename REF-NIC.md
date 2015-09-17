@@ -6,7 +6,7 @@ _Demo runs at **Linux** level._
 
 ###Features  
 | Feature | Description |
-| -       | -           |
+| ------- | ----------- |
 | Network STD.    | IEEE 802.3, IEEE 802.3u, IEEE 802.3ab |
 | Physical Layer  | 1. 1000/100/10Mbps Copper RJ45|
 |                 | 2. support Auto MDIX, support Auto Neg. |
@@ -51,7 +51,7 @@ _Demo runs at **Linux** level._
 ###Design Outline  
 ####Clocks  
 | Freq.  | Description |
-| - | -           |
+| ------ | ----------- |
 | 125MHz | PS FCLK0. Main clock for data path, especially the AXI4-Stream. |
 | 75MHz  | PS FCLK1. Main clock for control i/f, especially the AXI4-Lite. |
 | 200MHz | PS FCLK2. Aux. clock for delay ctrl in ONS20/ONS45 RGMII. |
@@ -75,8 +75,8 @@ Notice also the driver and devicetree adaptation for 1-to-4 MDIO management and 
 For Zynq PS address map, please refer to Appx. B of [Xilinx UG585](#).  
 For MAC and DMA register offset and description, please refer to [Xilinx PG138](#) and [Xilinx PG021](#).
 
-| ONS20/30/45 | - | BaseAddr | Notes |
-| -     | -            | -          | - |
+| ONS20/30/45 |    | BaseAddr | Notes |
+| ----------- | -- | -------- | ----- |
 | axi_dma0      |      | 0x40400000 | |
 | axi_dma1      |      | 0x40410000 | |
 | axi_dma2      |      | 0x40420000 | |
@@ -84,7 +84,7 @@ For MAC and DMA register offset and description, please refer to [Xilinx PG138](
 | axi_ethernet0 | eth1 | 0x43c00000 | MDIO bus master |
 | axi_ethernet1 | eth2 | 0x43c40000 | |
 | axi_ethernet2 | eth3 | 0x43c80000 | |
-| axi_ethernet3 | eth4 | 0x43cc0000 | |  
+| axi_ethernet3 | eth4 | 0x43cc0000 | |
 
 ###Demo  
 * Prepare the images in SD/TF card, or download the pre-built ones.
