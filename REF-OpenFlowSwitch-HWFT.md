@@ -79,6 +79,8 @@ When implementing HW FTs, the hardware abstraction layer translates the software
 ####Core Design  
 > _More details coming soon.._  
 
+Notice the difference of priority level between software linked list and hardware TCAM.  
+
 ![](https://github.com/MeshSr/wiki/blob/master/images/app-demo/ons-ofshw-core.png)  
 
 ###Address Map  
@@ -102,9 +104,9 @@ For MAC and DMA register offset and description, please refer to [Xilinx PG138](
 ####Sample Configurations  
 
 ###Demo  
-This is a demo without any controller in the scenario. Here's another page showing [how to run with RYU applications](https://github.com/MeshSr/wiki/wiki/Run-RYU-Buildin-App).  
+This is a demo without any controller in the scenario. Here's another page showing [how to run with RYU applications](https://github.com/MeshSr/wiki/wiki/Run-RYU-Builtin-App).  
 
-* Prepare the images in SD/TF card, following the instructions [here](https://github.com/MeshSr/wiki/wiki/Run-RYU-Buildin-App).  
+* Prepare the images in SD/TF card, following the instructions [here](https://github.com/MeshSr/wiki/wiki/Run-RYU-Builtin-App).  
 * Setup the topo like below.  
 
 ![](https://github.com/MeshSr/wiki/blob/master/images/app-demo/ons-ofs-topo-dpctl.png)  
