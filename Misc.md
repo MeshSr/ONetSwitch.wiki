@@ -48,7 +48,7 @@ _By 2014 Q4, all the versions are from Vivado 2013.4_
 
 > Embedded  
 
-* *LogiCORE IP Processing System 7* `PG082` `v5.3`  
+* **LogiCORE IP Processing System 7** `PG082` `v5.3`  
 * LogiCORE IP Processor System Reset Module `PG164` `v5.0`  
 * LogiCORE IP AXI4-Lite IP Interface (IPIF) `PG155` `v2.0`  
 * LogiCORE IP AXI Ethernet Lite MAC `PG135` `v2.0`  
