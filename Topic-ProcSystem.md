@@ -37,7 +37,7 @@ This core is the software interface around the Zynq-7000 platform processing sys
 #####Typical Configuration  
 `v5.3` `Vivado2013.4`  
 
-* PS-PL Configuration   
+* PS-PL Configuration
   * `General`: optionally check the first `FCLK_RESET0_N` for `Enable Clock Resets`  
   * `DMA Controller`: none in use  
   * `GP Master AXI Interface`:  optionally check the first `M_AXI GP0 interface`  
@@ -47,10 +47,10 @@ This core is the software interface around the Zynq-7000 platform processing sys
 ![](https://github.com/MeshSr/wiki/blob/master/images/ip/procsys/ps-2-pspl-gen-1.png)  
 ![](https://github.com/MeshSr/wiki/blob/master/images/ip/procsys/ps-2-pspl-gen-2.png)  
 
-* Peripheral I/O Pins & MIO Configuration    
+* Peripheral I/O Pins & MIO Configuration
   Configure these 2 tabs according to the spreadsheet [zynq-ps-cfg-mio.xlsx](https://github.com/MeshSr/wiki/blob/master/res/zynq-ps-cfg-mio.xlsx).  
 
-* Clock Configuration   
+* Clock Configuration
   See also from the spreadsheet [zynq-ps-cfg-ddr.xlsx](https://github.com/MeshSr/wiki/blob/master/res/zynq-ps-cfg-ddr.xlsx).  
 
 | Component | Enabled | Clock Src.   | Req. Freq. | Act. Freq. | Class |
@@ -117,10 +117,10 @@ This core is the software interface around the Zynq-7000 platform processing sys
 | DQS1 (ns)                    | 0.028   | (ignored) | 0.234   |
 | DQS2 (ns)                    | -0.009  | (ignored) | 0.341   |
 | DQS3 (ns)                    | -0.061  | (ignored) | 0.449   |
-| DQ[7:0] (ns)                 | 0.410   | (ignored) | 0.393   |
-| DQ[15:8] (ns)                | 0.411   | (ignored) | 0.450   |
-| DQ[23:16] (ns)               | 0.341   | (ignored) | 0.502   |
-| DQ[31:24] (ns)               | 0.358   | (ignored) | 0.557   |
+| DQ\[7:0\] (ns)               | 0.410   | (ignored) | 0.393   |
+| DQ\[15:8\] (ns)              | 0.411   | (ignored) | 0.450   |
+| DQ\[23:16\] (ns)             | 0.341   | (ignored) | 0.502   |
+| DQ\[31:24\] (ns)             | 0.358   | (ignored) | 0.557   |
 | Additive Latency (ns)        | 0.000   | (ignored) | 0.000   |
 
 * SMC Timing Calculation  
