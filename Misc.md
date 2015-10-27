@@ -2,17 +2,18 @@ _By 2014 Q4, all the versions are from Vivado 2013.4_
 
 ###Xilinx Data Sheets and User Guides  
 
+* Zynq Product Table [`Download`](http://www.xilinx.com/support/documentation/selection-guides/zynq7000-product-table.pdf)  
+* Zynq Overview `DS190` [`Download`](http://www.xilinx.com/support/documentation/data_sheets/ds190-Zynq-7000-Overview.pdf)    
+* Zynq (Z-7010 ~ Z-7020): DC and AC Switching Characteristics `DS187` [`Download`](http://www.xilinx.com/support/documentation/data_sheets/ds187-XC7Z010-XC7Z020-Data-Sheet.pdf)  
+* Zynq (Z-7030 ~ Z-7100): DC and AC Switching Characteristics `DS191` [`Download`](http://www.xilinx.com/support/documentation/data_sheets/ds191-XC7Z030-XC7Z045-data-sheet.pdf)  
 
-* Zynq-7000 All Programmable SoC Overview `DS190`  
-* Zynq-7000 All Programmable SoC (Z-7010, Z-7015, and Z-7020): DC and AC Switching Characteristics `DS187`  
-* Zynq-7000 All Programmable SoC (Z-7030, Z-7045, and Z-7100): DC and AC Switching Characteristics `DS191`  
+* Zynq Technical Reference Manual `UG585` [`Download`](http://www.xilinx.com/support/documentation/user_guides/ug585-Zynq-7000-TRM.pdf)  
+* Zynq Software Developers Guide `UG821` [`Download`](http://www.xilinx.com/support/documentation/user_guides/ug821-zynq-7000-swdev.pdf)  
+* Zynq Packaging and Pinout `UG865` [`Download`](http://www.xilinx.com/support/documentation/user_guides/ug865-Zynq-7000-Pkg-Pinout.pdf)  
+* Zynq PCB Design and Pin Planning Guide `UG933` [`Download`](http://www.xilinx.com/support/documentation/user_guides/ug933-Zynq-7000-PCB.pdf)  
 
-
-* Zynq-7000 All Programmable SoC Technical Reference Manual `UG585`  
-* Zynq-7000 All Programmable SoC Software Developers Guide `UG821`  
-* Zynq-7000 All Programmable SoC Packaging and Pinout `UG865`  
-* Zynq-7000 All Programmable SoC PCB Design and Pin Planning Guide `UG933`  
-
+* OS and Libraries Document Collection `UG643`  
+* AXI Reference Guide `UG761` `v14.3` [`Download`](http://www.xilinx.com/support/documentation/ip_documentation/axi_ref_guide/latest/ug761_axi_reference_guide.pdf)  
 
 ###Xilinx Intellectual Properties  
 

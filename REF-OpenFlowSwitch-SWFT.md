@@ -63,7 +63,7 @@ Reuse the images from [Reference NIC](https://github.com/MeshSr/wiki/wiki/REF-NI
 
 * Application and dependencies
 The _ofsoftswitch13_ is an OF1.3 compatible **user-space** software switch implementation. This application and the dependent libraries need to be cross-compiled for ARM architecture.  
-Find the instructions to make the cross-compilation [here](https://github.com/MeshSr/wiki/wiki/OfSoftSwitch13).
+Find the instructions to make the cross-compilation [here](https://github.com/MeshSr/wiki/wiki/Topic-OfSoftSwitch13).
   * the libraries need to be taken care of since the multi-level dependency. You can find the pre-built ones [here](https://github.com/MeshSr/common-bin/tree/master/lib).  
   * given the libs,  _ofsoftswitch13_ is easy to be ported to ONetSwitch platform - download the source code [repo](https://github.com/MeshSr/ofs-sw) to build a new one, or use the pre-built one.  
 
