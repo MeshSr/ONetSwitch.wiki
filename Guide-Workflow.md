@@ -16,8 +16,7 @@ It is a must to use the USB-UART when running an interactive program on the plat
 * Get a Linux Environment  
 Software development on ONetSwitch requires a Linux environment for easy cross compilation.  
 Ubuntu 12.04 LTS x86_64 may lack some needed 32-bit libraries. This can be fixed by installing `ia32-libs`.  
-Ubuntu 14.04 LTS x86_64 (by Sep 2015) cannot install `ia32-libs` directly. (Does anyone know the solution? Thanks.)  
-However, it would work if installing the libs on 12.04 then upgrading to 14.04.  
+Ubuntu 14.04 LTS x86_64 may also lack some needed 32-bit libraries. This can be fixed by installing `libc6-i386`. 
 * Install Xilinx Tools  
 Xilinx Vivado and SDK must be installed for ONetSwitch development. [Download](http://www.xilinx.com/support/download.html)  
 Notice that, by 2014 Q4, all our projects are developed with Vivado 2013.4.  
