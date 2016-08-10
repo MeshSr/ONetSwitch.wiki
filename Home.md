@@ -21,10 +21,13 @@ _Brief introduction to MeshSr ONetSwitch series' features, block diagrams, and b
   * [ONetSwitch30](https://github.com/MeshSr/wiki/wiki/ONetSwitch30)  
   * [ONetSwitch45](https://github.com/MeshSr/wiki/wiki/ONetSwitch45) 
   * [FMC4GE Daughter Card](https://github.com/MeshSr/wiki/wiki/ONetSwitch20)
+
 * __[Workflow](https://github.com/MeshSr/wiki/wiki/Guide-Workflow)__  
 _Design flows on Zynq SoC, related embedded software and high-level applications._  
+
 * __[Getting-Started](https://github.com/MeshSr/wiki/wiki/Guide-Getting-Started)__  
 _Projects simply utilizing individual design block, for quick hardware test, to make you getting started._
+
 * __[Reference Design](https://github.com/MeshSr/wiki/wiki/Guide-Reference-Design)__  
 _Projects implementing kinds of network applications, as references, to help your own customization._  
  
@@ -32,5 +35,6 @@ _Projects implementing kinds of network applications, as references, to help you
   * [OpenFlow Switch Hardware Implement](https://github.com/MeshSr/ONetSwitch/wiki/REF-OpenFlowSwitch-HWFT) 
   * [Traditional Layer 2 Switch implement](https://github.com/MeshSr/ONetSwitch/wiki/REF-Switch)
   * [Quad Gigabit Ethernet Ports SBC](https://github.com/MeshSr/ONetSwitch/wiki/REF-NIC)
+
 * __[Miscellaneous](https://github.com/MeshSr/wiki/wiki/Misc)__  
 _References (data sheet, user guide, etc.)_  
