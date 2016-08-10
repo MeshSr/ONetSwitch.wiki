@@ -27,5 +27,10 @@ _Design flows on Zynq SoC, related embedded software and high-level applications
 _Projects simply utilizing individual design block, for quick hardware test, to make you getting started._
 * __[Reference Design](https://github.com/MeshSr/wiki/wiki/Guide-Reference-Design)__  
 _Projects implementing kinds of network applications, as references, to help your own customization._  
+ 
+  * [OpenFlow Switch Software Implement](https://github.com/MeshSr/ONetSwitch/wiki/REF-OpenFlowSwitch-SWFT)  
+  * [OpenFlow Switch Hardware Implement](https://github.com/MeshSr/ONetSwitch/wiki/REF-OpenFlowSwitch-HWFT) 
+  * [Traditional Layer 2 Switch implement](https://github.com/MeshSr/ONetSwitch/wiki/REF-Switch)
+  * [Quad Gigabit Ethernet Ports SBC](https://github.com/MeshSr/ONetSwitch/wiki/REF-NIC)
 * __[Miscellaneous](https://github.com/MeshSr/wiki/wiki/Misc)__  
 _References (data sheet, user guide, etc.)_  
