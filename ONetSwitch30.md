@@ -1,5 +1,5 @@
 ###Overview
-ONetSwitch30 is a Quad Gigabit Ethernet Ports SBC based on Xilinx Zynq SoC, which combines the software programmability of ARM processors with the hardware programmability of FPGAs. With a FPGA programmable accelerator, five Gigabit Ethernet ports, Up to 3GB DDR3 DRAM, SATA connector, and Mini PCIe interface for WLAN Card. 
+ONetSwitch30 is a Quad Gigabit Ethernet Ports SBC based on Xilinx XC7Z030, which combines the software programmability of ARM processors with the hardware programmability of FPGAs. With a FPGA programmable accelerator, five Gigabit Ethernet ports, Up to 3GB DDR3 DRAM, SATA connector, and Mini PCIe Slot for WLAN Card or SSD Card. 
 
 
 ###Features  
