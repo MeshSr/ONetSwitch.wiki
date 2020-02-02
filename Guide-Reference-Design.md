@@ -1,4 +1,4 @@
-###Intro  
+### Intro  
 An ONetSwitch dedicates to networking applications, as what the product name implies. The 'All-Programmable' allows the users to get any of their inspiration realized by customizing the gateware and/or the software.  
 Reference designs here would help you
 * to comprehend the usage of board components in different cases  
@@ -8,7 +8,7 @@ Reference designs here would help you
 > _The letter 'O' in the product name stands for 'Open'._  
 > _We invite you to share when in such complicated network development._  
 
-###Project List  
+### Project List  
 * [NIC](https://github.com/MeshSr/wiki/wiki/REF-NIC)  
 _A host running Linux with all Ethernet ports as its NICs._  
 * [Switch](https://github.com/MeshSr/wiki/wiki/REF-Switch)  
