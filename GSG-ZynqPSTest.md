@@ -1,21 +1,21 @@
-###Intro  
+### Intro  
 This project set implements a minimum Zynq PS block with basic board settings, using templates provided by the SDK to test all peripherals and the DDR3 memory on the CPU side.  
 Get the Zynq Processing System, particularly the PS Ethernet, verified.  
 
 _Demo runs at **Linux** level, and **Xilinx SDK GDB** is used._  
 
-###Project List  
+### Project List  
 | Board | Project |
-| ----- | ------- |
+|:-----:|:-------:|
 |ONetSwitch20|[ons20-gsg-1-procsys](https://github.com/MeshSr/onetswitch20/tree/master/ons20-gsg-1-procsys)|
 |ONetSwitch30|[ons30-gsg-1-procsys](https://github.com/MeshSr/onetswitch30/tree/master/ons30-gsg-1-procsys)|
 |ONetSwitch45|[ons45-gsg-1-procsys](https://github.com/MeshSr/onetswitch45/tree/master/ons45-gsg-1-procsys)|
 
-###Pre-Built Images  
+### Pre-Built Images  
 * For quick start demo.  
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |
-| ----         |:------------:|:------------:|:------------:|
+|:------------:|:------------:|:------------:|:------------:|
 | boot.bin     |[`Download`](https://github.com/MeshSr/onetswitch20/blob/master/ons20-gsg-1-procsys/ready-to-download/boot.bin) |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-1-procsys/ready-to-download/boot.bin) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-gsg-1-procsys/ready-to-download/boot.bin) |
 | devicetree   |[`Download`](https://github.com/MeshSr/onetswitch20/blob/master/ons20-gsg-1-procsys/ready-to-download/devicetree.dtb) |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-1-procsys/ready-to-download/devicetree.dtb) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-gsg-1-procsys/ready-to-download/devicetree.dtb) |
 | kernel       |[`Download`](https://github.com/MeshSr/common-bin/blob/master/kernel/uImage) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/kernel/uImage) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/kernel/uImage) |
@@ -26,14 +26,14 @@ _Demo runs at **Linux** level, and **Xilinx SDK GDB** is used._
 * For image assembling.
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |
-| ----         |:------------:|:------------:|:------------:|
+|:------------:|:------------:|:------------:|:------------:|
 | system.bit   |[`Download`](https://github.com/MeshSr/onetswitch20/blob/master/ons20-gsg-1-procsys/ready-to-download/res/onetswitch_top.bit) |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-1-procsys/ready-to-download/res/onetswitch_top.bit) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-gsg-1-procsys/ready-to-download/res/onetswitch_top.bit) |
 | fsbl         |[`Download`](https://github.com/MeshSr/common-bin/blob/master/fsbl/fsbl-ons20.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/fsbl/fsbl-ons30.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/fsbl/fsbl-ons45.elf) |
 | u-boot (FAT) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons20-ram.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons30-ram.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons45-ram.elf) |
 | u-boot (EXT) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons20-ext.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons30-ext.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/u-boot/u-boot-ons45-ext.elf) |
 | rootfs (FAT) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/uramdisk.image.gz) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/uramdisk.image.gz) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/rootfs/uramdisk.image.gz) |
 
-###Target  
+### Target  
 1. Setup a minimum embedded system with Linux.
 2. Finish the peripheral test and memory test using SDK templates.
 3. Generate the FSBL, with optional configuration for the on-board clock generator.
@@ -42,7 +42,7 @@ _Demo runs at **Linux** level, and **Xilinx SDK GDB** is used._
 List of the targets in SDK PeripheralTest.  
 
 | Test | Target |
-| ---- | ------ |
+|:----:|:------:|
 | ScuGicSelfTestExample | SCU/GIC |
 | XDmaPs_Example_W_Intr | PS DMA |
 | EmacPsDmaIntrExample  | PS Ethernet |
@@ -56,7 +56,7 @@ List of the targets in SDK PeripheralTest.
 List of the targets in SDK MemoryTest.  
 
 | Test | Target |
-| ---- | ------ |
+|:----:|:------:|
 | PS DDR3 | DDR Wr/Rd in 32- 16- and 8-bit |
 | PS RAM  | RAM Wr/Rd in 32- 16- and 8-bit |
 
