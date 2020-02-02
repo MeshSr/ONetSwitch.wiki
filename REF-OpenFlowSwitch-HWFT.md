@@ -1,12 +1,12 @@
-###Intro  
+### Intro  
 The OpenFlowSwitch(HWFT, with Hardware Flow Table) reference design provides a set of board-specific projects.  
 This design achieves a hardware accelerated OpenFlow switch, using multiple stages of FPGA-implemented hardware flow tables, which are cascaded with software flow tables inside the vSwitch running in the CPU.  
 
 _Demo runs at **Linux** level._  
 
-###Features  
+### Features  
 | Feature | Description |
-| ------- | ----------- |
+|:-------:|:-----------:|
 | Network STD.    | IEEE 802.3, IEEE 802.3u, IEEE 802.3ab |
 | Physical Layer  | 1. 1000/100/10Mbps Copper RJ45|
 |                 | 2. support Auto MDIX, support Auto Neg. |
@@ -23,18 +23,18 @@ _Demo runs at **Linux** level._
 | Metadata        | Supported |
 | VLAN            | Support tag-remove/add/modify |
 
-###Project List  
+### Project List  
 | Board | Project |
-| ----- | ------- |
+|:-----:|:-------:|
 |ONetSwitch20|[ons20-app52-ref_ofshw](https://github.com/MeshSr/onetswitch20/tree/master/ons20-app52-ref_ofshw)|
 |ONetSwitch30|[ons30-app52-ref_ofshw](https://github.com/MeshSr/onetswitch30/tree/master/ons30-app52-ref_ofshw)|
 |ONetSwitch45|[ons45-app52-ref_ofshw](https://github.com/MeshSr/onetswitch45/tree/master/ons45-app52-ref_ofshw)|
 
-###Pre-Built Images  
+### Pre-Built Images  
 * For quick start demo.  
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |
-| ----         |:------------:|:------------:|:------------:|
+|:------------:|:------------:|:------------:|:------------:|
 | boot.bin     |[`Download`](https://github.com/MeshSr/onetswitch20/blob/master/ons20-app52-ref_ofshw/ready-to-download/boot.bin) |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-app52-ref_ofshw/ready-to-download/boot.bin) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-app52-ref_ofshw/ready-to-download/boot.bin) |
 | devicetree   |[`Download`](https://github.com/MeshSr/onetswitch20/blob/master/ons20-app52-ref_ofshw/ready-to-download/devicetree.dtb) |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-app52-ref_ofshw/ready-to-download/devicetree.dtb) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-app52-ref_ofshw/ready-to-download/devicetree.dtb) |
 | kernel       |[`Download`](https://github.com/MeshSr/common-bin/blob/master/kernel/uImage) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/kernel/uImage) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/kernel/uImage) |
@@ -45,7 +45,7 @@ _Demo runs at **Linux** level._
 * For image assembling.
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |
-| ----         |:------------:|:------------:|:------------:|
+|:------------:|:------------:|:------------:|:------------:|
 | system.bit   |[`Download`](https://github.com/MeshSr/onetswitch20/blob/master/ons20-app52-ref_ofshw/ready-to-download/res/onetswitch_top.bit) |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-app52-ref_ofshw/ready-to-download/res/onetswitch_top.bit) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-app52-ref_ofshw/ready-to-download/res/onetswitch_top.bit) |
 | dt source    |[`Download`](https://github.com/MeshSr/onetswitch20/blob/master/ons20-app52-ref_ofshw/ready-to-download/res/devicetree.dts) |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-app52-ref_ofshw/ready-to-download/res/devicetree.dts) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-app52-ref_ofshw/ready-to-download/res/devicetree.dts) |
 | fsbl         |[`Download`](https://github.com/MeshSr/common-bin/blob/master/fsbl/fsbl-ons20.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/fsbl/fsbl-ons30.elf) |[`Download`](https://github.com/MeshSr/common-bin/blob/master/fsbl/fsbl-ons45.elf) |
@@ -60,7 +60,7 @@ _Demo runs at **Linux** level._
 | script       |[`Download`](https://github.com/MeshSr/onetswitch20/blob/master/ons20-app52-ref_ofshw/ready-to-download/init.sh) |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-app52-ref_ofshw/ready-to-download/init.sh) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-app52-ref_ofshw/ready-to-download/init.sh) |
 
 
-###Block Diagram  
+### Block Diagram  
 * System level  
 HW FT = Hardware-implemented Flow Table  
 SW FT = Software-implemented Flow Table  
@@ -73,23 +73,23 @@ When implementing HW FTs, the hardware abstraction layer translates the software
 
 ![](https://github.com/MeshSr/wiki/blob/master/images/app-demo/ons-ofshw-blockdiag.png)  
 
-###Design Outline  
+### Design Outline  
 > _More details coming soon.._  
 
-####Core Design  
+#### Core Design  
 > _More details coming soon.._  
 
 Notice the difference of priority level between software linked list and hardware TCAM.  
 
 ![](https://github.com/MeshSr/wiki/blob/master/images/app-demo/ons-ofshw-core.png)  
 
-###Address Map  
-####Base Address  
+### Address Map  
+#### Base Address  
 For Zynq PS address map, please refer to Appx. B of [Xilinx UG585](#).  
 For MAC and DMA register offset and description, please refer to [Xilinx PG138](#) and [Xilinx PG021](#).  
 
 | ONS20/30/45   | BaseAddr   | Notes |
-| -----------   | --------   | ----- |
+|:-------------:|:----------:|:-----:|
 | axi_dma0      | 0x40400000 | |
 | axi_ethernet0 | 0x43c00000 | eth1, MDIO master |
 | axi_ethernet1 | 0x43c40000 | eth2 |
@@ -97,13 +97,13 @@ For MAC and DMA register offset and description, please refer to [Xilinx PG138](
 | axi_ethernet3 | 0x43cc0000 | eth4 |
 | packet_pipeline | 0x48000000 | range to 0x48ffffff |
 
-####Register Map  
+#### Register Map  
 
-####Register Description  
+#### Register Description  
 
-####Sample Configurations  
+#### Sample Configurations  
 
-###Demo  
+### Demo  
 This is a demo without any controller in the scenario. Here's another page showing [how to run with RYU applications](https://github.com/MeshSr/wiki/wiki/Run-RYU-Builtin-App).  
 
 * Prepare the images in SD/TF card, following the instructions [here](https://github.com/MeshSr/wiki/wiki/Run-RYU-Builtin-App).  
