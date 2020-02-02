@@ -60,13 +60,13 @@ List of the targets in SDK MemoryTest.
 | PS DDR3 | DDR Wr/Rd in 32- 16- and 8-bit |
 | PS RAM  | RAM Wr/Rd in 32- 16- and 8-bit |
 
-###Design Outline  
+### Design Outline  
 1. `VVD` Create a _Processing System 7_ with [board specific configuration](#), add _Processor System Reset Module_ for resetting logics.
 2. `VVD` Generate the wrapper, implement the design for the FPGA bitfile, then export the design to SDK.  
 2. `SDK` Create project using the FSBL template, add the configuration for the clock generator according to the [guide](#), build the FSBL for the .elf file.
 3. `SDK` Create projects using the PeripheralTest and MemoryTest templates.  
 
-###Demo  
+### Demo  
 * Prepare the images in SD/TF card, or download the pre-built ones.
 * (For ONS30/45) Check the message "AD9516 configuration done.." or a similar one displayed during the bootloader stage. This means the on-board clock generator is correctly configured.  
 * Check the log for the PS Ethernet during the startup process or 'dmesg'.  
