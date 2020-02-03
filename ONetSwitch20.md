@@ -1,8 +1,8 @@
-###Overview  
+### Overview  
 ONetSwitch20 is an All Programmable open networking innovation platform.  
 ONetSwitch20 adopts the Xilinx Zynq-7000 as the All Programmable CPU, and the Avnet/Digilent Zedboard as the motherboard. And it utilizes the MeshSr FMC4GE daughter card to extend four Gigabit Ethernet interfaces. Meanwhile, ONetSwitch20 strengthens reference designs of network interfaces and network applications, and customizes the common platform for mother card to a network system node with powerful performance on network process.  
 
-###Features  
+### Features  
 * General
   * Main Silicon _XC7Z020-1CLG484_
   * Power Supply _DC 12V_
@@ -23,11 +23,11 @@ ONetSwitch20 adopts the Xilinx Zynq-7000 as the All Programmable CPU, and the Av
   * Peripherals _I2S ADC / HDMI / VGA / OLED_
   * User IO _user LEDs/push buttons/DIP switch_
 
-###Block Diagram  
+### Block Diagram  
 
 ![](https://github.com/MeshSr/wiki/blob/master/images/ons20-hw-block-1.png)  
 
 ![](https://github.com/MeshSr/wiki/blob/master/images/ons20-hw-block-2.png)  
 
-###Specification
+### Specification
 For details of the board hardware, please download the [ONetSwitch20 Hardware User Guide](https://github.com/MeshSr/wiki/blob/master/doc/msr-ons20-hwug.pdf).
