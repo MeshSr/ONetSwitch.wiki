@@ -1,17 +1,17 @@
-###Intro  
+### Intro  
 This project set shows the basic interconnection among the PHYs and the MACs, verifies the Zynq PL Ethernet ports as a most important feature on an ONetSwitch.  
 Get the Gigabit Ethernet interfaces on the board verified.  
 
 _Demo runs at **u-boot** level._  
 
-###Project List  
+### Project List  
 | Board | Project |
 | ----- | ------- |
 |ONetSwitch20|[ons20-gsg-2-4x_loopmac](https://github.com/MeshSr/onetswitch20/tree/master/ons20-gsg-2-4x_loopmac)|
 |ONetSwitch30|[ons30-gsg-3-4x_loopmac](https://github.com/MeshSr/onetswitch30/tree/master/ons30-gsg-3-4x_loopmac)|
 |ONetSwitch45|[ons45-gsg-3-4x_loopmac](https://github.com/MeshSr/onetswitch45/tree/master/ons45-gsg-3-4x_loopmac)|
 
-###Pre-Built Images  
+### Pre-Built Images  
 * For quick start demo.  
 
 | File         | ONetSwitch20 | ONetSwitch30 | ONetSwitch45 |
@@ -39,22 +39,22 @@ _Demo runs at **u-boot** level._
 | ----         |:------------:|:------------:|:------------:|
 | script       | `N/A` |[`Download`](https://github.com/MeshSr/onetswitch30/blob/master/ons30-gsg-3-4x_loopmac/ready-to-download/res/vsc8574-setup.tcl) |[`Download`](https://github.com/MeshSr/onetswitch45/blob/master/ons45-gsg-3-4x_loopmac/ready-to-download/res/bcm5464_delay_mode.tcl) |
 
-###Target  
+### Target  
 1. Use Xilinx _AXI Ethernet_ IP for network applications, as the MACs (and internal PHYs in SGMII mode).
 2. Connect the MACs (and the internal PHY) to the external PHYs, which are managed by the MDIO.  
 3. Setup and test the loops at the AXI-Stream interface of _AXI Ethernet_ IP.  
 4. Verify the Gigabit Ethernet interfaces on the board.
 
-###Block Diagram  
+### Block Diagram  
 ![](https://github.com/MeshSr/wiki/blob/master/images/gsg-demo/ons-macloop-blockdiag.png)  
 
-###Design Outline  
+### Design Outline  
 1. `VVD` Create a simple ZYNQ7 system with _Processing System 7_ and _Processor System Reset Module_.  
 2. `VVD` Add 1x _AXI Ethernet with 'Shared Logic'_, which instantiates the quad PLL, the MMCM, and the IDELAYCTRL. Add another 3x _AXI Ethernet without 'Shared Logic'_.  
 3. `VVD` Manage all the generated _AXI Ethernet_ with an AXI GP interface, using _AXI Interconnect_.  
 4. `VVD` Connect 2 pairs of internal AXI-Stream Ctrl/Data loop, i.e., #0-#1 and #2-#3.
 
-###Demo  
+### Demo  
 * Prepare the images in SD/TF card, or download the pre-built ones.
 * Topo setup:
   * RJ45 #0: Traffic generator/source from PC.
